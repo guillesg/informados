@@ -1,0 +1,425 @@
+/* =======================================================
+   HERO
+======================================================= */
+
+.hero{
+
+    padding:50px 0 70px;
+
+    background:#f8fafc;
+
+}
+
+.hero__container{
+
+    width:min(1350px,92%);
+
+    margin:0 auto;
+
+}
+
+/* =======================================================
+   NOTICIA PRINCIPAL
+======================================================= */
+
+.hero__featured{
+
+    display:block;
+
+    text-decoration:none;
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 35px rgba(15,23,42,.08);
+
+    transition:.35s ease;
+
+    margin-bottom:35px;
+
+}
+
+.hero__featured:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 25px 55px rgba(15,23,42,.15);
+
+}
+
+/* =======================================================
+   IMAGEN
+======================================================= */
+
+.hero__featured-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    aspect-ratio:16/8;
+
+}
+
+.hero__featured-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:transform .6s ease;
+
+}
+
+.hero__featured:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* =======================================================
+   CATEGORÍA
+======================================================= */
+
+.hero__category{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    padding:8px 16px;
+
+    background:#0B63CE;
+
+    color:#fff;
+
+    border-radius:50px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+
+    box-shadow:0 8px 20px rgba(11,99,206,.35);
+
+}
+
+/* =======================================================
+   CONTENIDO
+======================================================= */
+
+.hero__featured-content{
+
+    padding:35px;
+
+}
+
+.hero__meta{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-bottom:18px;
+
+}
+
+.hero__dot{
+
+    width:5px;
+
+    height:5px;
+
+    border-radius:50%;
+
+    background:#94a3b8;
+
+}
+
+.hero__title{
+
+    font-size:2.7rem;
+
+    line-height:1.15;
+
+    color:#16202A;
+
+    margin-bottom:20px;
+
+    transition:.3s;
+
+}
+
+.hero__featured:hover .hero__title{
+
+    color:#0B63CE;
+
+}
+
+.hero__excerpt{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#4b5563;
+
+}
+
+/* =======================================================
+   GRID DE NOTICIAS
+======================================================= */
+
+.hero__grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+/* =======================================================
+   TARJETA
+======================================================= */
+
+.hero__card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    text-decoration:none;
+
+    box-shadow:0 10px 30px rgba(15,23,42,.08);
+
+    transition:.35s ease;
+
+}
+
+.hero__card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 22px 50px rgba(15,23,42,.15);
+
+}
+
+/* =======================================================
+   IMAGEN
+======================================================= */
+
+.hero__card-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    aspect-ratio:16/10;
+
+}
+
+.hero__card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:transform .6s ease;
+
+}
+
+.hero__card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* =======================================================
+   CONTENIDO
+======================================================= */
+
+.hero__card-content{
+
+    padding:24px;
+
+}
+
+.hero__card-title{
+
+    color:#16202A;
+
+    font-size:1.45rem;
+
+    line-height:1.35;
+
+    margin:16px 0;
+
+    transition:.3s;
+
+}
+
+.hero__card:hover .hero__card-title{
+
+    color:#0B63CE;
+
+}
+
+.hero__card-excerpt{
+
+    color:#64748b;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+}
+
+/* =======================================================
+   GRID DE NOTICIAS
+======================================================= */
+
+.hero__grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+/* =======================================================
+   TARJETA
+======================================================= */
+
+.hero__card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    text-decoration:none;
+
+    box-shadow:0 10px 30px rgba(15,23,42,.08);
+
+    transition:.35s ease;
+
+}
+
+.hero__card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 22px 50px rgba(15,23,42,.15);
+
+}
+
+/* =======================================================
+   IMAGEN
+======================================================= */
+
+.hero__card-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    aspect-ratio:16/10;
+
+}
+
+.hero__card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:transform .6s ease;
+
+}
+
+.hero__card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* =======================================================
+   CONTENIDO
+======================================================= */
+
+.hero__card-content{
+
+    padding:24px;
+
+}
+
+.hero__card-title{
+
+    color:#16202A;
+
+    font-size:1.45rem;
+
+    line-height:1.35;
+
+    margin:16px 0;
+
+    transition:.3s;
+
+}
+
+.hero__card:hover .hero__card-title{
+
+    color:#0B63CE;
+
+}
+
+.hero__card-excerpt{
+
+    color:#64748b;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+}
